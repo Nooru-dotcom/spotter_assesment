@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+ENV/
+env/
+.mypy_cache/
+.pytest_cache/
+# Node
+node_modules/
+/dist/
+/build/
+# IDEs
+.vscode/
+.idea/
+# Django
+*.log
+*.sqlite3
+/media/
+/staticfiles/
+# OS-specific
+Thumbs.db
+.DS_Store
